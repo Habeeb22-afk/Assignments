@@ -1,0 +1,18 @@
+.table{
+    border-collapse: collapse;
+    width: 50%;
+}
+.table,
+.table th,
+.table td{
+    border: 2px solid white;
+    background-color: rgb(255, 0, 0);
+}
+#myid{
+    background-color: rgb(247, 8, 8);
+    color: white;
+}
+.saka{
+    background-color: white;
+    color: rgb(245, 2, 2);
+}
